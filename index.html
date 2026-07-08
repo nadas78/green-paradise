@@ -30,128 +30,146 @@
 
     <h2>Nos Plantes</h2>
 
-    <div class="product-grid">
+    <!-- Barre de filtre -->
+    <div class="filter-bar">
+        <p class="filter-help">
+            💡 Utilisez la recherche et le prix pour trouver rapidement la plante qui vous plaît, puis cliquez sur « Acheter » : le formulaire de contact se remplira automatiquement pour que nous confirmions votre commande.
+        </p>
 
-        <div class="card">
-            <img src="images/Chlorophytum.jpg" alt="Monstera">
+        <div class="filter-controls">
+            <input type="text" id="searchInput" class="filter-input" placeholder="🔍 Rechercher une plante (ex: Cactus, Monstera...)">
+
+            <select id="priceFilter" class="filter-select">
+                <option value="all">Tous les prix</option>
+                <option value="low">Moins de 10 DT</option>
+                <option value="mid">10 DT - 20 DT</option>
+                <option value="high">Plus de 20 DT</option>
+            </select>
+
+            <button type="button" id="resetFilters" class="btn-reset">Réinitialiser</button>
+        </div>
+
+        <p id="resultCount" class="result-count"></p>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+        <div class="card" data-name="Chlorophytum" data-price="10">
+            <img src="images/Chlorophytum.jpg" alt="Chlorophytum">
             <h3>Chlorophytum</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/cactus.jpg" alt="Monstera">
+        <div class="card" data-name="Cactus" data-price="25">
+            <img src="images/cactus.jpg" alt="Cactus">
             <h3>Cactus</h3>
             <p>Plante tropicale élégante.</p>
             <span>25 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/syngonium.jpg" alt="Monstera">
+        <div class="card" data-name="Syngonium" data-price="24">
+            <img src="images/syngonium.jpg" alt="Syngonium">
             <h3>syngonium</h3>
             <p>Plante tropicale élégante.</p>
             <span>24 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/4.jpg" alt="Monstera">
-            <h3>Arum </h3>
+        <div class="card" data-name="Arum" data-price="15">
+            <img src="images/4.jpg" alt="Arum">
+            <h3>Arum</h3>
             <p>Plante tropicale élégante.</p>
             <span>15 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/laurier.jpg" alt="Monstera">
+        <div class="card" data-name="Laurier" data-price="10">
+            <img src="images/laurier.jpg" alt="Laurier">
             <h3>laurier</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/6.jpg" alt="Monstera">
+        <div class="card" data-name="Cardoline" data-price="10">
+            <img src="images/6.jpg" alt="Cardoline">
             <h3>Cardoline</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/spider iriss.jpg" alt="Monstera">
+        <div class="card" data-name="Spider iris" data-price="15">
+            <img src="images/spider iriss.jpg" alt="Spider iris">
             <h3>Spider iris</h3>
             <p>Plante tropicale élégante.</p>
             <span>15 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/menina.jpg" alt="Monstera">
+        <div class="card" data-name="Menina" data-price="20">
+            <img src="images/menina.jpg" alt="Menina">
             <h3>Menina</h3>
             <p>Plante tropicale élégante.</p>
             <span>20 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/9.jpg" alt="Monstera">
+        <div class="card" data-name="Monstera Deliciosa" data-price="10">
+            <img src="images/9.jpg" alt="Monstera Deliciosa">
             <h3>Monstera Deliciosa</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/10.jpg" alt="Monstera">
+        <div class="card" data-name="Monstera Deliciosa" data-price="25">
+            <img src="images/10.jpg" alt="Monstera Deliciosa">
             <h3>Monstera Deliciosa</h3>
             <p>Plante tropicale élégante.</p>
             <span>25 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/11.jpg" alt="Monstera">
+        <div class="card" data-name="Betonia maxin" data-price="20">
+            <img src="images/11.jpg" alt="Betonia maxin">
             <h3>Betonia maxin</h3>
             <p>Plante tropicale élégante.</p>
             <span>20 DT</span>
-            <button>Acheter</button>
-        </div><div class="card">
-            <img src="images/12.jpg" alt="Monstera">
+            <button class="btn-buy">Acheter</button>
+        </div>
+        <div class="card" data-name="Bh" data-price="20">
+            <img src="images/12.jpg" alt="Bh">
             <h3>Bh</h3>
             <p>Plante tropicale élégante.</p>
             <span>20 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        <div class="card">
-            <img src="images/14.jpg" alt="Monstera">
+        <div class="card" data-name="Kana" data-price="10">
+            <img src="images/14.jpg" alt="Kana">
             <h3>Kana</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        
-        <div class="card">
-            <img src="images/13.jpg" alt="Monstera">
+        <div class="card" data-name="Monstera Deliciosa" data-price="10">
+            <img src="images/13.jpg" alt="Monstera Deliciosa">
             <h3>Monstera Deliciosa</h3>
             <p>Plante tropicale élégante.</p>
             <span>10 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-        
-
-        <div class="card">
-            <img src="images/plant1.jpg" alt="Cactus">
+        <div class="card" data-name="Cactus Décoratif" data-price="7">
+            <img src="images/plant1.jpg" alt="Cactus Décoratif">
             <h3>Cactus Décoratif</h3>
             <p>Facile à entretenir.</p>
             <span>7 DT</span>
-            <button>Acheter</button>
+            <button class="btn-buy">Acheter</button>
         </div>
-
-        <div class="card">
-            <img src="images/plant2.jpg" alt="Ficus">
+        <div class="card" data-name="San" data-price="7">
+            <img src="images/plant2.jpg" alt="San">
             <h3>San</h3>
             <p>Idéal pour bureau et maison.</p>
             <span>7 DT</span>
-            <button>Acheter</button><div class="card">
-            
-        </div>
-        
+            <button class="btn-buy">Acheter</button>
         </div>
 
     </div>
+
+    <p id="noResults" class="no-results" hidden>😕 Aucune plante ne correspond à votre recherche. Essayez un autre mot-clé ou changez le filtre de prix.</p>
 
 </section>
 
@@ -179,13 +197,25 @@
 <section id="contact" class="contact">
 
     <h2>Contact</h2>
+    <p class="contact-help">
+        Remplissez ce formulaire pour confirmer votre commande. Indiquez la plante choisie, la quantité souhaitée et votre numéro de téléphone : nous vous contacterons rapidement pour finaliser la confirmation.
+    </p>
 
-    <form>
-        <input type="text" placeholder="Nom">
-        <input type="email" placeholder="Email">
-        <textarea placeholder="Votre message"></textarea>
-        <button type="submit">Envoyer</button>
+    <form id="contactForm">
+        <input type="text" id="nomInput" name="nom" placeholder="Nom" required>
+        <input type="email" id="emailInput" name="email" placeholder="Email">
+        <input type="tel" id="telInput" name="telephone" placeholder="Numéro de téléphone" required pattern="[0-9+ ]{8,}">
+
+        <fieldset class="plants-checklist-wrapper">
+            <legend>Choisissez une ou plusieurs plantes :</legend>
+            <div id="plantsChecklist" class="plants-checklist"></div>
+        </fieldset>
+
+        <input type="hidden" id="commandeInput" name="commande">
+        <button type="submit">Envoyer pour confirmation</button>
     </form>
+
+    <p id="formConfirm" class="form-confirm" hidden>✅ Merci ! Votre demande a bien été reçue, nous vous contactons par téléphone pour confirmer votre commande.</p>
 
 </section>
 
